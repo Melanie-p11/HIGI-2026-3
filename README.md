@@ -1,2 +1,5 @@
 # HIGI-2026-3
-Primer repositorio de prueba
+## Repositorio de prueba
+Primer repositorio visto en clase de herramientas informáticas y gestión de la información...
+
+- Primera modificación
